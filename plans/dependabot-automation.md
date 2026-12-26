@@ -219,6 +219,8 @@ at 3.x.
 
 ## Open questions for the user
 
+**2026-12-26: the auto-merge workflow is removed.** GitHub now blocks `pull_request_target` on public repos by default, so it had failed to start since 2026-12-04. Dependabot PRs are merged by hand once `test` passes, majors included. The auto-merge notes in this plan are history.
+
 _None outstanding._ The work is finished: config fixed, backlog cleared, auto-merge live and
 confirmed against real PRs. Steady state from here is one `routine` PR per week that merges
 itself once CI passes, plus an individual PR whenever a dependency ships a major.
